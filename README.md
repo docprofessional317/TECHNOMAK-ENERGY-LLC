@@ -278,7 +278,7 @@ company operations and projects.
 <h2 class="section-title">HSE Policies & Management System</h2>
 <h2>HSE Policies & Management System</h2>
 <li>ADNOC Corporate HSE Policy</li>
-<li>Corporate HSE Policy</li>
+    <a href="https://github.com/docprofessional317/TECHNOMAK-ENERGY-LLC/blob/main/ADNOC%20HSE%20GROUP%20POLICY.png?raw=true" target="_blank">
 <li>Drug and Alcohol Policy</li>
 <li>Stop Work Authority Policy</li>
 <li>Environmental Policy</li>
