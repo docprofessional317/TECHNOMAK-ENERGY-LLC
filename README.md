@@ -280,7 +280,7 @@ company operations and projects.
 <li>ADNOC Corporate HSE Policy</li>
      <li>
         <a href="https://github.com/docprofessional317/TECHNOMAK-ENERGY-LLC/blob/main/ADNOC%20HSE%20GROUP%20POLICY.png?raw=true" target="_blank">
-            Corporate HSE Policy
+            ADNOC Corporate HSE Policy
         </a>
     </li>
 <li>Drug and Alcohol Policy</li>
