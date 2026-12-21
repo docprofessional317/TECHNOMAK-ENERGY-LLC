@@ -372,12 +372,7 @@ company operations and projects.
 <p><b>Emergency:</b> Follow the approved project emergency contact directory.</p>
 </section>
 
-</div>
-
 <footer>
 <p>© 2026 TECHNOMAK ENERGY LLC | HSE DEPARTMENT</p>
 <p>ZERO HARM – SAFETY FIRST – ENVIRONMENTAL RESPONSIBILITY</p>
 </footer>
-
-</body>
-</html>
