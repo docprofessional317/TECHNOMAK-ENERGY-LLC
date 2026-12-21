@@ -277,6 +277,7 @@ company operations and projects.
 <section class="highlight" id="policies">
 <h2 class="section-title">HSE Policies & Management System</h2>
 <ul>
+<li>ADNOC Corporate HSE Policy</li>
 <li>Corporate HSE Policy</li>
 <li>Drug and Alcohol Policy</li>
 <li>Stop Work Authority Policy</li>
